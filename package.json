@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@discordjs/rest": "^2.6.3",
+    "@discordjs/ws": "^2.0.4",
+    "debug": "^4.4.3",
+    "discord.js-selfbot-v13": "^3.7.1",
+    "figlet": "^1.11.3",
+    "ws": "^8.21.1"
+  }
+}
